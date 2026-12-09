@@ -14,7 +14,6 @@ A quiet, single-page home for the music you save on YouTube Music. Sign in with 
 - Deep links such as `#track=VIDEO_ID` and a copyable share link
 - Exports the open playlist as `.m3u`, `.json`, or `.csv`, plus a copyable `yt-dlp` command
 - Keyboard shortcuts: `/` to search, `Space` to play or pause, `←` / `→` to seek
-- **Preview Demo** mode with sample playlists, so the UI works before you add a Client ID
 
 Nothing is uploaded or stored: the OAuth token stays in memory for the tab's lifetime and is revoked when you sign out.
 
@@ -45,7 +44,7 @@ Replace the placeholder with your client ID. That's the only edit needed — no 
 
 Drop `index.html` and `og-image.png` in a GitHub Pages repository (or any static host). The origin you added in step 5 must match the page's URL exactly, including `https` and any subdomain.
 
-Until you add a real client ID, the landing screen explains what's missing and **Preview Demo** opens sample playlists so you can test the whole interface.
+Until you add a real client ID, the landing screen tells you the client ID is missing instead of starting a sign-in that cannot work.
 
 ## Files
 
